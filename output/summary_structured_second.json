@@ -1,0 +1,97 @@
+{
+  "total_audio_duration_seconds": 259.994,
+  "short_overall_audio_summative": "A reflective interview with Mother Teresa discussing the impact of her Missionaries of Charity in Albania and globally, highlighting the transformation of the country post-communism, the expansion of charitable work, and the enduring spiritual mission of her organization. The conversation also touches on her gratitude toward the British people for their support and the global reach of her humanitarian efforts, including adoption and care for the poor and homeless.",
+  "speech_segment": [
+    {
+      "speaker_name": "speaker_2",
+      "guessed_speaker_name": "Bill Hamilton (BBC Correspondent)",
+      "start_time_mark_in_sec": 1.18,
+      "end_time_mark_in_sec": 36.22,
+      "segment_transcript": "Well, the communist dictatorship, which isolated Albania from the rest of the world for decades, also prevented one of its most famous citizens, Mother Teresa of Calcutta, from returning to her homeland. But since communism's collapse, Mother Teresa's Missionaries of Charity organisation has moved swiftly to help Europe's most impoverished country. Mother Teresa was particularly moved, apparently by the response of the British people, who gave £8 million to an appeal which followed a series of reports on Breakfast News. In her first television interview for ten years, Mother Teresa spoke to our correspondent, Bill Hamilton.",
+      "short_segment_summative": "Introduction of the interview by Bill Hamilton, contextualizing Mother Teresa's return to Albania post-communism and her global humanitarian work, including the British public's financial support for Albania's impoverished population.",
+      "segment_sentiment": "neutral"
+    },
+    {
+      "speaker_name": "speaker_1",
+      "guessed_speaker_name": "Bill Hamilton (BBC Correspondent)",
+      "start_time_mark_in_sec": 36.22,
+      "end_time_mark_in_sec": 79.58,
+      "segment_transcript": "For a lifetime she has radiated God's love across the globe, but only now can Albanians join the rest of the world in openly expressing their love for their country's most famous daughter, Mother Teresa of Calcutta. These are emotionally charged times for a nation where God was abolished and where people suffered unspeakable horrors for refusing to abandon their faith. The return of religious freedoms crowned by a first ever papal visit represented such a joyous moment for Mother Teresa that just for once she agreed to cast aside her normal practice of declining television interviews and talk to me about her country and her mission.",
+      "short_segment_summative": "Bill Hamilton reflects on the emotional significance of Mother Teresa's return to Albania, emphasizing the nation's historical suffering under communism and the joyous restoration of religious freedoms, including the papal visit. He highlights her rare decision to grant this interview.",
+      "segment_sentiment": "happy"
+    },
+    {
+      "speaker_name": "speaker_0",
+      "guessed_speaker_name": "Mother Teresa",
+      "start_time_mark_in_sec": 79.58,
+      "end_time_mark_in_sec": 97.26,
+      "segment_transcript": "That people, you could look at their faces, now you see that there is real peace. The first time when I came here, it was completely different, completely different. Difficult to explain, but it was different. But now it is so beautiful.",
+      "short_segment_summative": "Mother Teresa describes the profound transformation in Albania, noting the visible peace and beauty on people's faces compared to her earlier visits, which were marked by stark differences.",
+      "segment_sentiment": "happy"
+    },
+    {
+      "speaker_name": "speaker_1",
+      "guessed_speaker_name": "Bill Hamilton (BBC Correspondent)",
+      "start_time_mark_in_sec": 97.26,
+      "end_time_mark_in_sec": 103.135,
+      "segment_transcript": "But does it surprise you? Here we are reaching the end of the 20th century and it seems your work is in greater demand than ever.",
+      "short_segment_summative": "Bill Hamilton questions Mother Teresa about the continued relevance and demand for her humanitarian work as the 20th century draws to a close.",
+      "segment_sentiment": "neutral"
+    },
+    {
+      "speaker_name": "speaker_0",
+      "guessed_speaker_name": "Mother Teresa",
+      "start_time_mark_in_sec": 103.135,
+      "end_time_mark_in_sec": 138.545,
+      "segment_transcript": "Yes, and all over now we are in hundred and five countries and we have 500 Convents all round the world without counting India. Beautiful! Yeah, and what is very beautiful that many people thank me for giving them the opportunity to do works of love. It has helped so many people. They would have never had a chance to do anything for the poor and not through us. They are getting involved in the work so much.",
+      "short_segment_summative": "Mother Teresa affirms the global expansion of her organization, highlighting the joy of enabling others to engage in acts of love and service, which has profoundly impacted countless people's lives.",
+      "segment_sentiment": "happy"
+    },
+    {
+      "speaker_name": "speaker_1",
+      "guessed_speaker_name": "Bill Hamilton (BBC Correspondent)",
+      "start_time_mark_in_sec": 138.545,
+      "end_time_mark_in_sec": 154.62,
+      "segment_transcript": "Work that Mother Teresa insists is not confined just to the third world. Worried about the homeless situation in Britain, she's seeking to increase the number of centres and soup kitchens where her sisters are feeding several hundred people every day.",
+      "short_segment_summative": "Bill Hamilton notes Mother Teresa's focus on addressing homelessness in Britain, emphasizing her organization's efforts to expand soup kitchens and feeding centers across the country.",
+      "segment_sentiment": "neutral"
+    },
+    {
+      "speaker_name": "speaker_0",
+      "guessed_speaker_name": "Mother Teresa",
+      "start_time_mark_in_sec": 154.62,
+      "end_time_mark_in_sec": 203.42,
+      "segment_transcript": "God has been so good to us, to give us the opportunity to serve Him, because Jesus said very clearly, whatever you do to the least of brethren, you did it to me. You gave a glass of water in my name to me. If you receive a little child in my name, you receive me. And we have received thousands of children all over the place. Yes, it's wonderful. We have given in adoption over 3,000 children. Two or three children went to England also. And one of them is grown big, now married. And the first thing she wrote to me, she said, Mother, please give me one little child. So I want to do to the child what you did to me.",
+      "short_segment_summative": "Mother Teresa reflects on the divine purpose of their work, citing biblical teachings to emphasize the spiritual significance of serving the poor and vulnerable. She shares inspiring stories of adoption and the profound impact of their efforts, including a former adoptee who now seeks to continue the cycle of love and care.",
+      "segment_sentiment": "happy"
+    },
+    {
+      "speaker_name": "speaker_1",
+      "guessed_speaker_name": "Bill Hamilton (BBC Correspondent)",
+      "start_time_mark_in_sec": 203.42,
+      "end_time_mark_in_sec": 208.045,
+      "segment_transcript": "When your lifetime's work is finally over, will your organization carry on?",
+      "short_segment_summative": "Bill Hamilton asks about the future of Mother Teresa's organization after her lifetime.",
+      "segment_sentiment": "neutral"
+    },
+    {
+      "speaker_name": "speaker_1",
+      "guessed_speaker_name": "Bill Hamilton (BBC Correspondent)",
+      "start_time_mark_in_sec": 208.045,
+      "end_time_mark_in_sec": 209.34,
+      "segment_transcript": "Oh, yes.",
+      "short_segment_summative": "Mother Teresa briefly responds affirmatively to Bill Hamilton's question about the continuity of her organization.",
+      "segment_sentiment": "neutral"
+    },
+    {
+      "speaker_name": "speaker_0",
+      "guessed_speaker_name": "Mother Teresa",
+      "start_time_mark_in_sec": 209.34,
+      "end_time_mark_in_sec": 259.994,
+      "segment_transcript": "It is not I who are doing it. It is God's work. And that is why we must do everything possible not to spoil God's work, that it remains His. We do it like that and we are sure to do it well then, because it is not how much we do, but how much love we put into doing it. That makes all the difference. And I'm very, very grateful to the English people who have done so much to help peace, love and joy to bring into this country. The people appreciate it very much. I don't know if they have very much, come very close to the English people. I don't know how, but so I'm thanking all of you for what you have all done for our people here.",
+      "short_segment_summative": "Mother Teresa emphasizes the divine origin of their work, stressing the importance of love and humility in their mission. She expresses deep gratitude to the British people for their support, which has brought peace, love, and joy to Albania, and acknowledges the profound impact of their collective efforts.",
+      "segment_sentiment": "happy"
+    }
+  ],
+  "overall_audio_sentiment": "happy"
+}

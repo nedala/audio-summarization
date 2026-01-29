@@ -38,18 +38,10 @@ models/.cache/torch/NeMo/
 *.pt
 *.bin
 
-# Notebook and output data
-output/
-teresa_output/
-vad_outputs/
-pred_rttms/
-speaker_outputs/
-
 # Transcribed or exported audio/video
 *.wav
 *.mp3
 *.m4a
-*.webm
 
 # Pickles and local artifacts
 *.pkl
