@@ -37,8 +37,3 @@ Quick usage
 Configuration
 - Edit `config/diar_infer_telephonic.yaml` parameters for different domains or model choices (VAD, embedding model, clustering, ASR settings).
 
-Privacy & licensing
-- This repository contains example code and notebooks. Be careful with audio that contains private or regulated data. Remove credentials from the environment before publishing.
-
-If you want help
-- I can: trim or rework the notebooks into runnable scripts, add a minimal CLI, or prepare a small demo README with sample commands.
