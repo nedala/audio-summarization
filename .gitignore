@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+secrets.env
+credentials
+
+# Python distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Model caches and large downloads
+models/
+models/.cache/
+models/.cache/torch/
+models/.cache/torch/NeMo/
+*.ckpt
+*.pth
+*.pt
+*.bin
+
+# Notebook and output data
+output/
+teresa_output/
+vad_outputs/
+pred_rttms/
+speaker_outputs/
+
+# Transcribed or exported audio/video
+*.wav
+*.mp3
+*.m4a
+*.webm
+
+# Pickles and local artifacts
+*.pkl
+
+# Logs
+*.log

@@ -1,0 +1,11 @@
+pydub
+openai-whisper
+# --- HuggingFace ---
+huggingface_hub
+transformers
+tokenizers
+# --- Nemo ---
+nemo_toolkit[asr]==2.5.3
+megatron-core==0.15.2
+datasets==4.5.0
+ml_dtypes
